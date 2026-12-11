@@ -22,10 +22,10 @@ bool overlaps(const Bird& bird, const Piller& p) {
     const auto b = bird.getPosition();
     const auto q = p.getPosition();
 
-    return b.x < q.x + p.width &&
-           b.x + bird.width > q.x &&
-           b.y < q.y + p.height &&
-           b.y + bird.height > q.y;
+    return b.x-10 < q.x + p.width &&
+           b.x-10 + bird.width > q.x &&
+           b.y-10 < q.y + p.height &&
+           b.y-10 + bird.height > q.y;
 }
 
 int main(int, char**) {
@@ -83,7 +83,7 @@ int main(int, char**) {
                 renderer.draw(p);
                 p.update(dt);
             }
-            if (posts[0].getPosition().x <0) {
+            if (posts[0].getPosition().x +posts[0].getWidth() <0) {
                 posts.erase(posts.begin());
             }
             for (auto& p : posts) {

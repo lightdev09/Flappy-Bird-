@@ -10,5 +10,6 @@ class Piller : public TinyGl::Rectangle
     void update(float dt);
     void setStep(int step){m_step = step;}
     glm::vec2 getPosition()const {return {position};}
+    int getWidth()const{return width;};
     void getGeometry(Geometry& geometry) const override;
 };
