@@ -1,0 +1,7 @@
+[submodule "vendor/TinyGL"]
+	path = vendor/TinyGL
+	url = https://github.com/lightdev09/TinyGL.git
+	ignore = dirty
+[submodule "vendor/SDL"]
+	path = vendor/SDL
+	url = https://github.com/libsdl-org/SDL.git
